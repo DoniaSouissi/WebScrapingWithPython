@@ -1,7 +1,5 @@
 # Price Scope: web scraping with Python for data analysis
 
-Course: Decision Support Information Systems
-Author: Donia Souissi
 
 ## Overview
 This project collects laptop listings from [Tunisianet](https://www.tunisianet.com.tn/301-pc-portable-tunisie),
